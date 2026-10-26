@@ -1,0 +1,3 @@
+Put cover.jpg here (the main photo on the card),
+plus the work photos: 01.jpg, 02.jpg, 03.jpg ... (7-8 is ideal).
+jpg, png and webp all work. Portrait photos (4:5) look best.

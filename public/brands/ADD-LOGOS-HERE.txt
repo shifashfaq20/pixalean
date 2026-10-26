@@ -1,0 +1,3 @@
+Optional: brand logos (svg, or png with a transparent background),
+named after the brand, e.g. khaadi.svg, rang-rasiya.png, hsy.svg.
+Until a logo is added, the brand name is shown instead.

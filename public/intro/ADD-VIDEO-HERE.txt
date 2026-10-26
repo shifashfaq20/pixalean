@@ -1,0 +1,4 @@
+Optional: a transparent video of a model walking in place, side view, facing LEFT.
+walk.webm  (VP9 with alpha, for Chrome/Android/Firefox)
+walk.mov   (HEVC with alpha, for Safari/iPhone)
+Until these exist, an illustrated silhouette walks across the hero instead.

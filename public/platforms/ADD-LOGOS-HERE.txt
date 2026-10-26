@@ -1,0 +1,9 @@
+Official platform logos, shown on the services where those platforms are used.
+Download them from each platform's official brand resources page and save as:
+  instagram.svg (or .png)  - Meta Brand Resource Center
+  facebook.svg             - Meta Brand Resource Center
+  youtube.svg              - YouTube Brand Resources
+  google.svg               - Google Brand Resource Center
+  tiktok.svg               - TikTok brand guidelines
+Use the files exactly as provided (no recolouring or stretching), which is what the platforms require.
+Until a logo is added, the platform name is shown instead.

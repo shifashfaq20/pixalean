@@ -1,0 +1,10 @@
+One photo per service, named after the service slug:
+  photoshoots-video.jpg
+  pr-media-coverage.jpg
+  influencer-celebrity-marketing.jpg
+  styling-creative-direction.jpg
+  website-design-development.jpg
+  seo-google-ranking.jpg
+  social-media-ads.jpg
+  online-advertising.jpg
+  ai-tools-automation.jpg
